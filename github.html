@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simpleng GitHub Profile</title>
+    <!-- I-link natin ang ating external CSS file -->
+    <link rel="stylesheet" href="github.css" />
+    <!-- Isa-sama natin ang Font Awesome para sa mga icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <i class="fab fa-github"></i>
+          <span>Chris GitHub</span>
+        </div>
+
+        <nav class="main-nav">
+          <!--  Dropdown Menu for GitHub  -->
+          <div class="dropdown">
+            <button class="dropdown-btn">
+              GitHub Guides<i class="fasfa-caret-down"></i>
+            </button>
+            <div id="guidesDropdown" class="dropdown-content">
+              <a href="PullRequests.html">Pull requests</a>
+              <a href="Issues.html">Issues</a>
+              <a href="Fork.html">Fork</a>
+              <a href="Branches.html">Branches</a>
+              <a href="Commit&Merge.html">Commit & Merge</a>
+              <a href="ReadMe-Guide.html">ReadMe.md</a>
+            </div>
+          </div>
+          <!--  Dropdown Menu for Git Commands  -->
+          <div class="dropdown">
+            <button class="dropdown-btn">
+              Git Commands<i class="fasfa-caret-down"></i>
+            </button>
+            <div id="guidesDropdown" class="dropdown-content">
+              <a href="#">Git Commands</a>
+              <a href="#">Git Tools</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="main-container container">
+      <!-- Sidebar para sa Profile Info -->
+      <aside class="profile-sidebar">
+        <img src="chris.jpg" alt="ChrisMenesesDev" class="profile-picture" />
+        <h1 class="profile-name">[Crisanto Meneses]</h1>
+        <p class="profile-username">@ChrisMenesesDev</p>
+        <p class="profile-bio">
+          Isang web developer na mahilig gumawa ng mga cool na bagay gamit ang
+          code. Ito ay isang sample bio.
+        </p>
+        <button class="edit-profile-btn">Edit profile</button>
+        <div class="profile-stats">
+          <i class="fas fa-users"></i> <strong>9,846,724</strong> followers
+          &middot; <strong>9,870</strong> following
+        </div>
+      </aside>
+
+      <!-- Main Content para sa mga Repositories -->
+      <main class="content-area">
+        <div class="tabs">
+          <button class="tab-link active" data-tab="repositories">
+            <i class="fas fa-book-bookmark"></i> Repositories
+          </button>
+          <button class="tab-link" data-tab="projects">
+            <i class="fas fa-table-columns"></i> Projects
+          </button>
+          <button class="tab-link" data-tab="stars">
+            <i class="fas fa-star"></i> Stars
+          </button>
+        </div>
+
+        <!-- Content ng bawat Tab -->
+        <div id="repositories" class="tab-content active">
+          <div class="repo-card">
+            <h3><a href="#">my-first-website</a></h3>
+            <p>
+              Isang personal portfolio website na ginawa gamit ang HTML at CSS.
+            </p>
+            <span class="repo-language html"></span> HTML
+          </div>
+          <div class="repo-card">
+            <h3><a href="#">javascript-calculator</a></h3>
+            <p>Isang simpleng calculator na may basic operations.</p>
+            <span class="repo-language js"></span> JavaScript
+          </div>
+          <div class="repo-card">
+            <h3><a href="#">api-project</a></h3>
+            <p>Isang proyekto na kumukuha ng data mula sa isang public API.</p>
+            <span class="repo-language js"></span> JavaScript
+          </div>
+        </div>
+
+        <div id="projects" class="tab-content">
+          <p>Wala pang mga proyekto na ipapakita dito.</p>
+        </div>
+
+        <div id="stars" class="tab-content">
+          <p>Wala pang mga starred repository.</p>
+        </div>
+      </main>
+    </div>
+
+    <!-- I-link natin ang ating external JavaScript file bago magsara ang body tag -->
+    <script src="github.js"></script>
+  </body>
+</html>

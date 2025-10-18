@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tungkol sa Pull Requests</title>
+    <!-- Gagamitin natin ang parehong CSS para consistent ang design -->
+    <link rel="stylesheet" href="github.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <!-- Link pabalik sa iyong main page -->
+        <div class="logo">
+          <a href="github.html" class="home-link">
+            <i class="fab fa-github"></i>
+            Chris GitHub
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="container content-page">
+      <h1>Ano ang isang Pull Request (PR)?</h1>
+      <p>
+        Sa mundo ng software development, lalo na kapag gumagamit ng Git at mga
+        platform tulad ng GitHub, ang <strong>Pull Request</strong> (o "PR") ay
+        isang paraan para ipaalam sa iba ang mga pagbabagong ginawa mo sa code
+        na nasa isang repository. Ito ay parang isang pormal na proposal na
+        nagsasabing, "Heto ang mga pagbabago na ginawa ko. Paki-review naman at
+        kung okay sa inyo, isama na natin sa main project."
+      </p>
+
+      <h2>Bakit Ito Mahalaga?</h2>
+      <p>
+        Ang mga pull request ay sentro ng <em>collaborative coding</em> o
+        pagtutulungan sa pag-code. Ito ang mga dahilan kung bakit ito mahalaga:
+      </p>
+      <ul>
+        <li>
+          <strong>Code Review:</strong> Pinapayagan nito ang ibang miyembro ng
+          team na suriin (review) ang iyong code bago ito isama sa pangunahing
+          codebase. Nakakatulong ito para makahanap ng mga error, mag-suggest ng
+          mas magandang paraan ng pag-code, at masigurong mataas ang kalidad ng
+          code.
+        </li>
+        <li>
+          <strong>Discussion:</strong> Nagkakaroon ng lugar para pag-usapan ang
+          mga pagbabago. Puwedeng mag-iwan ng komento ang mga reviewer sa bawat
+          linya ng code na binago mo.
+        </li>
+        <li>
+          <strong>Project History:</strong> Nagiging malinaw ang history ng
+          proyekto. Madaling makita kung sino ang gumawa ng pagbabago, kailan
+          ito ginawa, at bakit ito ginawa.
+        </li>
+      </ul>
+
+      <h2>Paano Gumagana ang Isang Karaniwang PR Workflow?</h2>
+      <ol>
+        <li>
+          <strong>Mag-fork ng Repository:</strong> Kinokopya mo ang buong
+          repository sa sarili mong account.
+        </li>
+        <li>
+          <strong>Gumawa ng Bagong Branch:</strong> Sa iyong forked repository,
+          gumagawa ka ng bagong "branch" para paglagyan ng iyong mga pagbabago.
+        </li>
+        <li>
+          <strong>Mag-commit ng Changes:</strong> Ginagawa mo na ang mga
+          pagbabago sa code at isine-save mo ito gamit ang `git commit`.
+        </li>
+        <li>
+          <strong>Mag-push sa Iyong Fork:</strong> I-a-upload (`git push`) mo
+          ang iyong branch na may mga bagong commit sa iyong forked repository
+          sa GitHub.
+        </li>
+        <li>
+          <strong>Magbukas ng Pull Request:</strong> Mula sa iyong forked
+          repository, bubuksan mo ang isang pull request pabalik sa orihinal na
+          repository.
+        </li>
+        <li>
+          <strong>Review at Merge:</strong> Susuriin ng mga may-ari ng orihinal
+          na repository ang iyong PR. Kung aprubado na, isasama na nila
+          (`merge`) ang iyong code sa main project.
+        </li>
+      </ol>
+
+      <a href="github.html" class="back-button">Bumalik sa Profile</a>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tungkol sa Fork</title>
+    <!-- Tiyaking tama ang pangalan ng iyong CSS file dito -->
+    <link rel="stylesheet" href="github.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <!-- Link pabalik sa iyong main page -->
+        <div class="logo">
+          <a href="github.html" class="home-link">
+            <i class="fab fa-github"></i>
+            Chris GitHub
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="container content-page">
+      <h1>Ano ang "Fork"?</h1>
+      <p>
+        Ang <strong>"Fork"</strong> ay ang proseso ng paggawa ng sarili mong
+        kopya ng isang repository (proyekto) ng ibang tao. Kapag nag-"fork" ka
+        ng isang proyekto, nagkakaroon ka ng eksaktong kopya nito sa sarili mong
+        GitHub account. Ito ay iyo nang pag-aari at malaya mo itong baguhin nang
+        hindi naaapektuhan ang orihinal na proyekto.
+      </p>
+
+      <h2>Bakit Ito Mahalaga?</h2>
+      <ul>
+        <li>
+          <strong>Ligtas na Pag-eeksperimento:</strong> Dahil may sarili ka nang
+          kopya, pwede kang mag-eksperimento, magdagdag, o magbura ng code nang
+          walang takot na masira ang orihinal na proyekto.
+        </li>
+        <li>
+          <strong>Pag-ambag sa Ibang Proyekto:</strong> Ito ang unang hakbang
+          para makapag-ambag sa mga open-source projects. Gagawa ka ng pagbabago
+          sa iyong "forked" na kopya at pagkatapos ay ipapasa mo ito sa orihinal
+          na proyekto sa pamamagitan ng isang <strong>Pull Request</strong>.
+        </li>
+        <li>
+          <strong>Pagsisimula ng Sariling Proyekto:</strong> Kung may nagustuhan
+          kang proyekto at gusto mo itong gamiting basehan para sa sarili mong
+          ideya, pwede mo itong i-fork at mula doon ay ituloy ang pag-develop.
+        </li>
+      </ul>
+
+      <h2>Ang Karaniwang Workflow</h2>
+      <p>Ito ang tipikal na daloy ng trabaho kapag gumagamit ng Fork:</p>
+      <pre class="workflow-diagram">
+Original Project ---> Ikaw ay nag-Fork ---> Sarili mong Kopya sa GitHub
+ (Upstream)                                        (Origin)
+                                                         |
+                                                         v
+                                              I-clone mo sa iyong Computer
+                                                   (Local Copy)
+                                                         |
+                                                         v
+                                               Gumawa ka ng Pagbabago
+                                                         |
+                                                         v
+                                                 I-push pabalik sa
+                                               iyong Sariling Kopya
+                                                         |
+                                                         v
+                                                  Gumawa ng Pull Request
+                                              pabalik sa Original Project
+        </pre
+      >
+
+      <a href="github.html" class="back-button">Bumalik sa Profile</a>
+    </div>
+  </body>
+</html>

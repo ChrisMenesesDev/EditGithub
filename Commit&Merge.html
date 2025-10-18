@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tungkol sa Commit at Merge</title>
+    <!-- Tiyaking tama ang pangalan ng iyong CSS file dito -->
+    <link rel="stylesheet" href="github.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <!-- Link pabalik sa iyong main page -->
+        <div class="logo">
+          <a href="github.html" class="home-link">
+            <i class="fab fa-github"></i>
+            Chris GitHub
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="container content-page">
+      <h1>Ano ang "Commit"?</h1>
+      <p>
+        Ang <strong>"Commit"</strong> ay ang proseso ng pag-record o pag-save ng
+        mga pagbabago mo sa iyong local repository. Isipin mo ito bilang isang
+        "snapshot" o retrato ng iyong mga files sa isang partikular na oras.
+      </p>
+      <p>
+        Bawat commit ay may kasamang isang <strong>commit message</strong>,
+        isang maikling deskripsyon kung ano ang mga pagbabagong nagawa mo.
+        Napakahalaga nito para maintindihan mo at ng ibang developers ang
+        kasaysayan (history) ng proyekto.
+      </p>
+      <h2>Halimbawa ng Magandang Commit Message</h2>
+      <pre class="code-block">
+feat: Add user login functionality
+
+- Create login form with email and password fields.
+- Add validation for user input.
+- Implement basic authentication check.
+        </pre
+      >
+
+      <hr class="section-divider" />
+
+      <h1>Ano ang "Merge"?</h1>
+      <p>
+        Ang <strong>"Merge"</strong> ay ang proseso ng pagsasama ng mga
+        pagbabago mula sa isang branch papunta sa isa pa. Ito ang paraan para
+        kunin ang lahat ng "commits" na ginawa mo sa iyong feature branch (hal.
+        `feature/new-login`) at ilapat ang mga ito sa `main` branch.
+      </p>
+      <p>
+        Kapag na-approve na ang isang <strong>Pull Request</strong>, ang susunod
+        na hakbang ay i-"merge" ito. Dito na permanenteng nagiging parte ng
+        pangunahing codebase ang iyong mga pagbabago.
+      </p>
+
+      <a href="github.html" class="back-button">Bumalik sa Profile</a>
+    </div>
+  </body>
+</html>

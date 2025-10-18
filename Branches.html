@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tungkol sa Branches</title>
+    <!-- Tiyaking tama ang pangalan ng iyong CSS file dito -->
+    <link rel="stylesheet" href="github.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <!-- Link pabalik sa iyong main page -->
+        <div class="logo">
+          <a href="github.html" class="home-link">
+            <i class="fab fa-github"></i>
+            Chris GitHub
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="container content-page">
+      <h1>Ano ang "Branches"?</h1>
+      <p>
+        Isipin mo ang iyong proyekto bilang isang puno. Ang pangunahing bersyon
+        ng iyong code ay ang <strong>"main branch"</strong> (dati'y tinatawag na
+        "master"), na siyang pinaka-puno mismo. Ang isang
+        <strong>"branch"</strong> ay isang sangay na humihiwalay mula sa puno.
+        Ito ay isang hiwalay na linya ng development.
+      </p>
+      <p>
+        Pinapayagan ka nitong gumawa ng mga pagbabago, magdagdag ng bagong
+        feature, o ayusin ang isang bug nang hindi direktang ginagalaw ang
+        matatag at gumaganang "main" branch.
+      </p>
+
+      <h2>Paano Ito Gumagana?</h2>
+      <p>
+        Kapag gumawa ka ng bagong branch, para kang gumawa ng kopya ng iyong
+        proyekto sa puntong iyon. Lahat ng "commits" o pagbabago na gagawin mo
+        ay mapupunta lamang sa branch na iyon.
+      </p>
+
+      <div class="branch-diagram">
+        <div class="branch-line main">
+          <span>main</span>
+          <div class="commit"></div>
+          <div class="commit"></div>
+          <div class="commit merge-point"></div>
+          <div class="commit"></div>
+        </div>
+        <div class="branch-line feature">
+          <span>feature/new-login</span>
+          <div class="commit"></div>
+          <div class="commit"></div>
+        </div>
+        <div class="branch-arrow"></div>
+        <div class="branch-label">Gumawa ng bagong branch</div>
+        <div class="merge-label">I-merge pabalik sa main</div>
+      </div>
+
+      <h2>Bakit Ito Mahalaga?</h2>
+      <ul>
+        <li>
+          <strong>Parallel Development:</strong> Maraming developers ang pwedeng
+          sabay-sabay na magtrabaho sa iba't ibang features sa kani-kanilang
+          branches.
+        </li>
+        <li>
+          <strong>Kaligtasan:</strong> Pinapanatiling malinis at gumagana ang
+          `main` branch. Ang mga bagong code ay sinusubukan muna sa ibang branch
+          bago ito isama sa main.
+        </li>
+        <li>
+          <strong>Pag-organisa:</strong> Madaling makita kung anong mga
+          pagbabago ang nakapaloob sa isang partikular na feature o bug fix.
+        </li>
+      </ul>
+
+      <a href="github.html" class="back-button">Bumalik sa Profile</a>
+    </div>
+  </body>
+</html>
